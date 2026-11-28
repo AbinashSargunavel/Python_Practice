@@ -13,14 +13,11 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Modules" Type="Folder">
-			<Item Name="Sample-1.lvlib" Type="Library" URL="../Libraries/Sample-1/Sample-1.lvlib"/>
+		<Item Name="Libraries" Type="Folder" URL="../Libraries">
+			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
 		<Item Name="Test VIs" Type="Folder" URL="../Test VIs">
 			<Property Name="NI.DISK" Type="Bool">true</Property>
-		</Item>
-		<Item Name="Testers" Type="Folder">
-			<Item Name="Test Sample-1 API.vi" Type="VI" URL="../Libraries/Sample-1/Test Sample-1 API.vi"/>
 		</Item>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
